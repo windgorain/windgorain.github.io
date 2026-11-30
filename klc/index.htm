@@ -28,14 +28,15 @@
 
                 <div class="line">
                     <div style="display: flex; gap: 10px; margin-top: auto;">
-                        <a href="download/klc_0.2.4.tar.gz" style="background-color:#765498;" class="download-btn"><i class="fas fa-download"></i>下载</a>
+                        <a href="download/klc_0.2.5.tar.gz" style="background-color:#765498;" class="download-btn"><i class="fas fa-download"></i>下载</a>
+                        <a href="doc/index.htm" class="download-btn" style="background-color:#987654;" target="_blank">KLC文档中心</a>
                     </div>
                 </div>
 
                 <div class="line">
                     <div class="line-item">
                         <i class="fas fa-code-branch"></i>
-                        <span>当前版本：v0.2.4</span>
+                        <span>当前版本：v0.2.5</span>
                     </div>
                     <a href="version.htm">
                         <div class="line-item">
@@ -45,7 +46,7 @@
                     </a>
                     <div class="line-item">
                         <i class="fas fa-calendar-alt"></i>
-                        <span>最新发布日期：2026年11月1日</span>
+                        <span>最新发布日期：2026年11月30日</span>
                     </div>
                 </div>
 
@@ -65,16 +66,15 @@
                         <i class="fas fa-bolt"></i>
                     </div>
                     <div>
-                        <h3>简单快捷</h3>
-                        <p>快速的修改内核功能</p>
+                        <h3>扩展eBPF</h3>
+                        <p>无需开发内核模块, 扩展eBPF功能</p>
                     </div>
                 </div>
                 
                 <div class="grid-details">
-                    <p> 快速编译/加载/卸载 </p>
-                    <p>方便的扩展ebpf功能</p>
-                    <p>单APP可加载多实例, 也可加载APP的不同版本</p>
-                    <p>不断流升级, 方便热升级</p>
+                    <p> 使用eBPF拓展eBPF功能</p>
+                    <p> 无需开发内核模块, 降低开发难度 </p>
+                    <p> 随时可以加载/卸载/重载</p>
                 </div>
             </div>
 
@@ -84,15 +84,31 @@
                         <i class="fas fa-arrows-alt"></i>
                     </div>
                     <div>
-                        <h3>良好的兼容性</h3>
+                        <h3>兼容性</h3>
                         <p>和内核版本解耦</p>
                     </div>
                 </div>
                 
                 <div class="grid-details">
-                    <p>APP只需要编译一次即可多内核版本上运行(Run Anywhere)</p>
-                    <p>无需发布源代码, 用户直接加载APP运行</p>
-                    <p>部分APP即可在用户态/内核态运行, 方便调试</p>
+                    <p>APP编译结果可在多个内核版本上运行</p>
+                    <p>部分APP在用户态/内核态都可运行, 便于调试</p>
+                </div>
+            </div>
+
+            <div class="grid-card windows">
+                <div class="grid-header">
+                    <div class="grid-icon">
+                        <i class="fas fa-arrows-alt"></i>
+                    </div>
+                    <div>
+                        <h3>无需发布源代码</h3>
+                        <p>对闭源商业场景友好</p>
+                    </div>
+                </div>
+                
+                <div class="grid-details">
+                    <p>无需发布源代码, 只需编译为APP发布即可</p>
+                    <p>用户只需加载APP, 无需自行编译</b>
                 </div>
             </div>
 
@@ -124,9 +140,8 @@
                 </div>
                 
                 <div class="grid-details">
-                    <p> 数量丰富的基础组件, 足够日常使用 </p>
-                    <p> 提供复杂组件, 依赖KLC </p>
-                    <p> 支持开发新组件 </p>
+                    <p> 持续扩充的APP库</p>
+                    <p> 支持开发第三方组件 </p>
                 </div>
             </div>
 

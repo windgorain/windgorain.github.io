@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文档中心 · KLC</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+<div class="doc-wrapper">
+    <h1>示例说明</h1>
+    samples目录中存放了示例源码
+    <table>
+        <tr><td width=200px>samples/hello_world</td><td>KLC Hello World 程序</td></tr>
+        <tr><td>samples/klcfunc</td><td>扩展eBPF Helper</td></tr>
+        <tr><td>samples/tcp_echo</td><td>TCP Echo</td></tr>
+        <tr><td>samples/klua</td><td>在内核中打印LUA信息<td></tr>
+        <tr><td>samples/luaxdp</td><td>在XDP程序中使用LUA<td></tr>
+    </table>
+
+    <div class="page-nav" id="pageNav">
+        <div class="nav-prev"><div class="nav-label">上一篇</div><a class="nav-link" id="prevLink">加载中...</a></div>
+        <div class="nav-next"><div class="nav-label">下一篇</div><a class="nav-link" id="nextLink">加载中...</a></div>
+    </div>
+</div>
+
+<script> var current_id = "samples"; </script>
+<script src="pages.js"></script>
+<script src="/js/base.js"></script>
+
+</body>
+</html>

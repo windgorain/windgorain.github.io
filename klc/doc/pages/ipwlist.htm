@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文档中心 · KLC</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+<div class="doc-wrapper">
+    <h1>ipwlist: IP白名单系统</h1>
+    <p>只允许白名单内的IP访问本机</p>
+    <h2>源码</h2>
+    <p>spf/kapp/ipwlist</p>
+    <h2>APP</h2>
+    <p>bin/spf/kapp/ipwlist.o</p>
+
+    <h2>使用说明</h2>
+<pre><p class="code">#加载国内IP白名单, 仅允许国内IP访问本机
+sudo ./klctool load spf spf/kapp/ipwlist.o -r
+#卸载
+sudo ./klctool unload instance ipwlist
+</p></pre>
+
+    <div class="page-nav" id="pageNav">
+        <div class="nav-prev"><div class="nav-label">上一篇</div><a class="nav-link" id="prevLink">加载中...</a></div>
+        <div class="nav-next"><div class="nav-label">下一篇</div><a class="nav-link" id="nextLink">加载中...</a></div>
+    </div>
+</div>
+
+<script> var current_id = "ipwlist"; </script>
+<script src="pages.js"></script>
+<script src="/js/base.js"></script>
+
+</body>
+</html>

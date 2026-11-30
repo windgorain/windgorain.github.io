@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文档中心 · KLC</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+<div class="doc-wrapper">
+    <h1>加载SPF或.o文件</h1>
+    <h2>命令格式</h2>
+    <p> klctool load spf [-i instance] [-r] 文件路径</p>
+    <h2>说明</h2>
+    <table>
+        <tr><td width=100px>-i instance</td><td>指定加载的实例名称, 如果不指定, 则默认使用文件名作为实例名</td></tr>
+        <tr><td>-r</td><td>覆盖已经存在的实例</td></tr>
+    </table>
+
+    <h2>示例</h2>
+    <p>加载两个doorbell实例: </p>
+<pre><p class="code">$ sudo ./klctool load spf spf/kapp/doorbell.o -i doorbell1 -r
+$ sudo ./klctool load spf spf/kapp/doorbell.o -i doorbell2 -r
+$ sudo ./klctool show instance
+ Instance:doorbell1, File:doorbell.spf
+ Instance:doorbell2, File:doorbell.spf
+</p></pre>
+
+    <div class="page-nav" id="pageNav">
+        <div class="nav-prev"><div class="nav-label">上一篇</div><a class="nav-link" id="prevLink">加载中...</a></div>
+        <div class="nav-next"><div class="nav-label">下一篇</div><a class="nav-link" id="nextLink">加载中...</a></div>
+    </div>
+</div>
+
+<script> var current_id = "klc_load_spf"; </script>
+<script src="pages.js"></script>
+<script src="/js/base.js"></script>
+
+</body>
+</html>

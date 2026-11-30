@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文档中心 · KLC</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+<div class="doc-wrapper">
+    <h1>APP说明</h1>
+    spf/kapp目录中存放了APP源码
+
+    <table>
+        <tr><td width=200px> spf/kapp/sniffer </td><td> 监控本机请求的HTTP域名, 并将进程名/进程号/域名打印出来 </td><tr>
+        <tr><td> spf/kapp/pktgen </td><td> 内核发包工具 </td></tr>
+        <tr><td> spf/kapp/dnsblock </td><td> DNS请求阻断 </td></tr>
+        <tr><td> spf/kapp/dnsdoctor </td><td> 将指定域名解析为指定IP地址</td></tr>
+        <tr><td> spf/kapp/ipwlist </td><td> IP白名单</td></tr>
+        <tr><td> spf/kapp/doorbell </td><td> 门禁敲门系统 </td></tr>
+    </table>
+
+    <div class="page-nav" id="pageNav">
+        <div class="nav-prev"><div class="nav-label">上一篇</div><a class="nav-link" id="prevLink">加载中...</a></div>
+        <div class="nav-next"><div class="nav-label">下一篇</div><a class="nav-link" id="nextLink">加载中...</a></div>
+    </div>
+</div>
+
+<script> var current_id = "apps"; </script>
+<script src="pages.js"></script>
+<script src="/js/base.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文档中心 · KLC</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+<div class="doc-wrapper">
+    <h1>HTTP Sniffer</h1>
+    <p>监控出向和入向的HTTP请求, 并将 进程名/进程号/域名 打印出来</p>
+    <h2>源码</h2>
+    <p>spf/kapp/sniffer</p>
+    <h2>APP</h2>
+    <p>bin/spf/kapp/http_sniffer.o</p>
+
+    <h2>使用说明</h2>
+<pre><p class="code">sudo ./spf/kapp/http_sniffer_load.sh
+</p></pre>
+
+    <h2>打印示例</h2>
+<pre><p class="code">$ sudo ./spf/kapp/http_sniffer_load.sh
+Press Ctrl+C to quit
+            curl-68700   [003] d.... 41555.831430: bpf_trace_printk: Output: Host: www.vnmesh.com
+</p></pre>
+
+    <div class="page-nav" id="pageNav">
+        <div class="nav-prev"><div class="nav-label">上一篇</div><a class="nav-link" id="prevLink">加载中...</a></div>
+        <div class="nav-next"><div class="nav-label">下一篇</div><a class="nav-link" id="nextLink">加载中...</a></div>
+    </div>
+</div>
+
+<script> var current_id = "httpsniffer"; </script>
+<script src="pages.js"></script>
+<script src="/js/base.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文档中心 · KLC</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+<div class="doc-wrapper">
+    <h1>什么是KLC</h1>
+    <p> 
+        VNMesh KLC 是 一款内核可编程系统（Kernel Level Context）。它的核心目标是让开发者能够以一种更简单、高效且兼容性更好的方式，在 Linux 内核层面运行程序，支持扩展 eBPF 的功能、运行驱动、以及运行内核应用。
+    </p>
+
+    <h2>技术特点</h2>
+    <p>
+        <li>eBPF功能扩展: KLC 允许开发者使用 eBPF 编写自定义的 helper 函数，从而突破原生 eBPF 的一些限制（例如不能执行大循环），实现更复杂的内核功能，而无需编写完整的内核模块。</li>
+        <li>一次编译到处运行: 这是 KLC 的兼容性优势。基于 KLC 开发的应用（APP）只需要编译一次，就能在多个不同版本的 Linux 内核上运行，无需针对每个内核版本重新编译。</li>
+        <li>仅需发布二进制APP：基于KLC开发APP，作者不需要公开APP源代码，用户拿到编译好的文件直接加载就能用，对商业组件或闭源场景比较友好。</li>
+        <li>热升级与多实例: 支持在业务不中断的情况下进行升级（不断流升级），并且单个 APP 可以加载多个实例，或者同时运行多个相同或不同版本的APP。 </li>
+        <li>用户态/内核态双跑：部分 APP 既能在用户态跑（方便调试），也能切到内核态跑（追求性能），调试稳定后再下发到内核，开发体验会友好很多。</li>
+    </p>
+
+    <!-- ========== 上一篇/下一篇导航（每个子页面都需要复制这一段） ========== -->
+    <div class="page-nav" id="pageNav">
+        <div class="nav-prev"><div class="nav-label">上一篇</div><a class="nav-link" id="prevLink">加载中...</a></div>
+        <!-- <div class="nav-home"><a class="nav-link" onclick="goHome()">🏠 首页</a></div> -->
+        <div class="nav-next"><div class="nav-label">下一篇</div><a class="nav-link" id="nextLink">加载中...</a></div>
+    </div>
+</div>
+
+<script> var current_id = "what_is_klc"; </script>
+<script src="pages.js"></script>
+<script src="/js/base.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文档中心 · KLC</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+<div class="doc-wrapper">
+    <h1>dnsblock: DNS请求阻断</h1>
+    <p>将指定域名解析为特定IP</p>
+    <h2>源码</h2>
+    <p>spf/kapp/dnsdoctor</p>
+    <h2>APP</h2>
+    <p>bin/spf/kapp/dnsdoctor.o</p>
+
+    <h2>使用说明</h2>
+<pre><p class="code">#加载DNS Doctor, 将指定域名解析为指定IP地址
+sudo ./klctool load spf spf/kapp/dnsdoctor.o -r
+#设置IP地址
+sudo ./klctool run dnsdoctor ip 1.1.1.1
+#添加域名规则, 将example.com及其子域名解析为指定IP
+sudo ./klctool run dnsdoctor add rule example.com
+#显示规则, 显示格式为"域名 : 匹配次数"
+sudo ./klctool run dnsdoctor show rule
+#删除规则
+sudo ./klctool run dnsdoctor del rule example.com
+#卸载dnsdoctor
+sudo ./klctool unload instance dnsdoctor
+</p></pre>
+
+    <div class="page-nav" id="pageNav">
+        <div class="nav-prev"><div class="nav-label">上一篇</div><a class="nav-link" id="prevLink">加载中...</a></div>
+        <div class="nav-next"><div class="nav-label">下一篇</div><a class="nav-link" id="nextLink">加载中...</a></div>
+    </div>
+</div>
+
+<script> var current_id = "dnsdoctor"; </script>
+<script src="pages.js"></script>
+<script src="/js/base.js"></script>
+
+</body>
+</html>
