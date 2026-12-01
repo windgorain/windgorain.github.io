@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文档中心 · KLC</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+<div class="doc-wrapper">
+    <h1>编译KLC</h1>
+    <h2>下载源码</h2>
+    <p> 到<a href="/klc/index.htm" target="_blank"> vnmesh.com/klc/index.htm </a> 下载源代码</p>
+    <h2>编译ko模块</h2>
+<pre><p class="code">tar xzf klc_0.2.5.tar.gz #将下载的文件解压
+cd klc
+./build_ko.sh  #编译ko模块
+ls -l bin/*.ko    #显示编译后的文件
+</p></pre>
+
+    <h2>编译APP</h2>
+    <p>KLC已经携带编译好的APP, 正常情况下无需自行编译APP. 用户修改源代码后, 可以自行编译</p>
+<pre><p class="code">./build_app.sh  #编译samples/apps/drivers
+ls -l bin/samples/*.o    #显示编译后的Samples
+ls -l bin/spf/kapp/*.o    #显示编译后的APP
+ls -l bin/drivers/*.o    #显示编译后的Drivers
+</p></pre>
+
+    <div class="page-nav" id="pageNav">
+        <div class="nav-prev"><div class="nav-label">上一篇</div><a class="nav-link" id="prevLink">加载中...</a></div>
+        <div class="nav-next"><div class="nav-label">下一篇</div><a class="nav-link" id="nextLink">加载中...</a></div>
+    </div>
+</div>
+
+<script> var current_id = "klc_compile"; </script>
+<script src="pages.js"></script>
+<script src="/js/base.js"></script>
+
+</body>
+</html>

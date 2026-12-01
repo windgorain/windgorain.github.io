@@ -1,6 +1,8 @@
 const CURRENT_PAGE_ID = current_id;
 let pageList = [
         { id: "what_is_klc", title: "KLC是什么" },
+        { id: "klc_compile", title: "编译KLC" },
+        { id: "klc_load", title: "加载/卸载KLC" },
         { id: "klc_base_cmd", title: "KLC基础命令" },
         { id: "klc_load_spf", title: "加载SPF或.o文件" },
         { id: "klc_show_instance", title: "显示实例列表" },
