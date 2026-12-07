@@ -40,7 +40,7 @@ function isValidUsername(username) {
 function buildRequestParams(action) {
     const params = new URLSearchParams();
     params.append('do', action);
-    params.append('username', username_input.value);
+    params.append('username', username_input.value.toLowerCase());
     params.append('password', password_input.value);
     params.append('phone', phone_input.value);
     params.append('vldcode', vldcode_input.value);
