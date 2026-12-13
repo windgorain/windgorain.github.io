@@ -9,6 +9,8 @@
                     <h3>资源</h3>
                     <ul>
                         <li><a href="/traversal/index.htm">内网穿透</a></li>
+                        <li><a href="/orchflow/index.htm">OrchFlow可编排防火墙</a></li>
+                        <li><a href="/klc/index.htm">KLC内核可编程</a></li>
                         <li><a href="/mgw/index.htm">MGW内核编排</a></li>
                     </ul>
                 </div>

@@ -113,10 +113,10 @@ sudo sh builder/nf/nf_cnip.sh
 #加载 nf.dport 防火墙, 仅对外开放部分端口. 可查看脚本内容了解端口列表
 sudo sh builder/nf/nf_dport.sh
 
-#可以临时关闭防护墙, 以 nf.dport 防火墙为例
+#关闭防护墙, 以 nf.dport 防火墙为例
 sudo klctool disable instance -p nf.dport
 
-#可以再次打开防护墙
+#再次打开防护墙
 sudo klctool enable instance -p nf.dport
 
 #可以卸载防火墙
