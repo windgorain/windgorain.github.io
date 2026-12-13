@@ -115,13 +115,13 @@ sudo sh builder/nf/nf_cnip.sh
 sudo sh builder/nf/nf_dport.sh
 
 #关闭防护墙, 以 nf.dport 防火墙为例
-sudo klctool disable instance -p nf.dport
+sudo klctool disable instance -p nf.dport/
 
 #再次打开防护墙
-sudo klctool enable instance -p nf.dport
+sudo klctool enable instance -p nf.dport/
 
 #可以卸载防火墙
-sudo klctool unload instance -p nf.dport
+sudo klctool unload instance -p nf.dport/
 
         </pre>
         </section>
