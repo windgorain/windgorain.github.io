@@ -52,6 +52,80 @@
        </div>
     </section>
 
+    <section class="container">
+        <div class="section-title">
+            <h2>特点</h2>
+       </div>
+
+        <div class="grids">
+
+            <div class="grid-card windows">
+                <div class="grid-header">
+                    <div class="grid-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div>
+                        <h3>可编排</h3>
+                        <p>像是搭积木一样构建内核防火墙</p>
+                    </div>
+                </div>
+                
+                <div class="grid-details">
+                    <p> 可根据自身需求构建不同类型防火墙 </p>
+                    <p> 无需开发内核模块, 降低使用难度 </p>
+                    <p> 随时可以加载/卸载/重载 </p>
+                    <p> 可创建多个工作组共同工作 </p>
+                </div>
+            </div>
+
+            <div class="grid-card windows">
+                <div class="grid-header">
+                    <div class="grid-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div>
+                        <h3>支持新增组件</h3>
+                        <p>用户可以自行开发新增组件</p>
+                    </div>
+                </div>
+                
+                <div class="grid-details">
+                    <p> 用户可以基于KLC自行开发新的组件 </p>
+                    <p> 组件库可持续扩充</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="section-title">
+            <h2>使用示例</h2>
+       </div>
+        <section class="instructions">
+        <pre>
+#安装KLC
+./install_klc.sh
+
+#加载 nf.cnip 防火墙, 禁止国外IP访问本机
+sudo sh builder/nf/nf_cnip.sh
+
+#加载 nf.dport 防火墙, 仅对外开放部分端口. 可查看脚本内容了解端口列表
+sudo sh builder/nf/nf_dport.sh
+
+#可以临时关闭防护墙, 以 nf.dport 防火墙为例
+sudo klctool disable instance -p nf.dport
+
+#可以再次打开防护墙
+sudo klctool enable instance -p nf.dport
+
+#可以卸载防火墙
+sudo klctool unload instance -p nf.dport
+
+        </pre>
+        </section>
+    </section>
+
     <div id="footbar"></div> <script src="/js/footbar.js"></script>
     <div id="copyright"></div> <script src="/js/copyright.js"></script>
     <script src="/js/base.js"></script>
