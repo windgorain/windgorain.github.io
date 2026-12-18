@@ -65,16 +65,32 @@
                         <i class="fas fa-bolt"></i>
                     </div>
                     <div>
-                        <h3>可编排</h3>
+                        <h3>灵活编排</h3>
                         <p>像是搭积木一样构建内核防火墙</p>
                     </div>
                 </div>
                 
                 <div class="grid-details">
                     <p> 可根据自身需求构建不同类型防火墙 </p>
-                    <p> 无需开发内核模块, 降低使用难度 </p>
-                    <p> 随时可以加载/卸载/重载 </p>
-                    <p> 可创建多个工作组共同工作 </p>
+                    <p> 灵活的热更新, 不影响整体工作的情况下替换其中任一组件 </p>
+                    <p> 可创建多个命名空间和工作组共同工作 </p>
+                </div>
+            </div>
+
+            <div class="grid-card windows">
+                <div class="grid-header">
+                    <div class="grid-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div>
+                        <h3>稳定</h3>
+                        <p>稳定性由基础组件保证</p>
+                    </div>
+                </div>
+                
+                <div class="grid-details">
+                    <p>拥有大量经验证的基础组件</p>
+                    <p>使用稳定组件构建的复杂服务同样稳定</p>
                 </div>
             </div>
 
@@ -106,22 +122,27 @@
         <section class="instructions">
         <pre>
 #安装KLC
-./install_klc.sh
+sudo ./install_klc.sh
 
-#加载 nf.cnip 防火墙, 禁止国外IP访问本机
-sudo sh builder/nf/nf_cnip.sh
+#可以选择加载哪些功能, 我们以cnip和ipacl为例
 
-#加载 nf.dport 防火墙, 仅对外开放部分端口. 可查看脚本内容了解端口列表
-sudo sh builder/nf/nf_dport.sh
+#加载cnip功能, 此功能禁止国外IP访问本机
+sudo klctool load orch orch/cnip.orch
 
-#关闭防护墙, 以 nf.dport 防火墙为例
-sudo klctool disable instance -p nf.dport/
+#加载ipacl功能, 此功能可以配置本机IPACL. 可查看配置文件了解默认规则列表
+sudo klctool load orch orch/ipacl.orch
 
-#再次打开防护墙
-sudo klctool enable instance -p nf.dport/
+#关闭ipacl功能
+sudo klctool disable instance -p ipacl/
 
-#可以卸载防火墙
-sudo klctool unload instance -p nf.dport/
+#再次打开ipacl功能
+sudo klctool enable instance -p ipacl/
+
+#卸载ipacl功能
+sudo klctool unload instance -p ipacl/
+
+#卸载cnip功能
+sudo klctool unload instance -p cnip/
 
         </pre>
         </section>

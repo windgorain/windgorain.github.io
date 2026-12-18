@@ -103,9 +103,7 @@
                 </div>
                 
                 <div style="display: flex; gap: 10px; margin-top: auto;">
-                    <a href="download/vnmesh_pn/vnmesh_pn_pro_linux_x64_1.1.12.tar.gz" class="download-large-btn"><i class="fas fa-download"></i>x64 CPU </a>
-                    <a href="download/vnmesh_pn/vnmesh_pn_pro_linux_arm64_1.1.12.tar.gz" class="download-large-btn"><i class="fas fa-download"></i>Arm64 CPU </a>
-                    <a href="download/vnmesh_pn/vnmesh_pn_pro_linux_arm32_1.1.12.tar.gz" class="download-large-btn"><i class="fas fa-download"></i>Arm32 CPU </a>
+                    如需部署, 请联系我们
                 </div>
             </div>
 
@@ -205,14 +203,27 @@
                 </div>
 
                 <br>
-                <div class="step">
-                    <h3>设备映射(Pro版)</h3>
-                </div>
+
+                <h2>设备映射(Pro版)</h2>
 
                 <div class="step">
                     <h3>安装KLC</h3>
                     <p>
-                        Pro版本依赖KLC系统支持, 需要先下载KLC, 并编译和加载KLC到内核.
+                        sudo install_klc.sh
+                    </p>
+                </div>
+
+                <div class="step">
+                    <h3>修改配置文件</h3>
+                    <p>
+                        修改spf/xnetp.orch文件, 找到其中一行xdp_dev = eth0, 将eth0修改为您的真实接口名
+                    </p>
+                </div>
+
+                <div class="step">
+                    <h3>重启服务</h3>
+                    <p>
+                        sudo systemctl restart vnmesh_pn
                     </p>
                 </div>
 
@@ -223,30 +234,6 @@
                         xnetp-view&gt; <font color=green> save </font>  &nbsp; &nbsp;  #保存配置
                     </p>
                 </div>
-
-                <div class="step">
-                    <h3>设备映射过滤规则</h3>
-                    <p>
-                        在文件 script/xnetp_auto_run.sh 存在默认的设备映射规则(修改配置文件后, 重启服务生效) <br>
-<font color=green>
-<pre>
-#配置map_acl, 用于设备映射过滤规则
-sudo ./leaf/mgw-acl add -n map_acl -a drop -t 1   #icmp报文禁止映射到内网设备
-sudo ./leaf/mgw-acl add -n map_acl -a drop -t tcp --dport 22  #22端口禁止映射到内网设备, 默认送给本机, 用户如果需要映射到内网可以自行修改
-sudo ./leaf/mgw-acl default pass -n map_acl #默认其它情况, 映射到内网设备
-</pre>
-</font> 
-<br>
-                        您可以通过如下命令行在线修改端口过滤规则(实时生效, 服务重启失效):
-<font color=green>
-<pre>
-sudo ./mgw/leaf/mgw-acl add -n app_port -a 0 -t tcp --dport 80    #例如允许80端口映射到客户端. -a 0 表示允许
-sudo ./mgw/leaf/mgw-acl add -n app_port -a 1 -t tcp --dport 443   #例如禁止443端口映射到客户端. -a 1 表示禁止
-</pre>
-</font>
-                    </p>
-                </div>
-
             </div>
         </section>
     </section>
